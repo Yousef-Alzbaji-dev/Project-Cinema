@@ -1,0 +1,21 @@
+===== RECEIPT =====
+Booking: B001
+Customer: Ali
+Seats: 2
+Amount: $15.00
+Payment: Card
+===================
+===== RECEIPT =====
+Booking: B001
+Customer: C001
+Seats: 1
+Amount: $10.0
+Payment: Card
+===================
+===== RECEIPT =====
+Booking: B002
+Customer: Yousef
+Seats: Darazan
+Amount: $Darazan
+Payment: Cash
+===================

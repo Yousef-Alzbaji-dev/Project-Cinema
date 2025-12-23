@@ -1,0 +1,7 @@
+A001,Ready,none
+A003,Pending,sound
+A004,Ready,none
+A005,Resolved,none
+A006,Under Maintenance, none
+A008,Pending,projector
+A015,Ready, none
